@@ -30,17 +30,13 @@ const Header = () => {
     return (
         <header>
             <h1>Ian's portfolio</h1>
-            {currentTheme === 'dark' ?
-                <IconContext.Provider value={{ style: { fontSize: "34px", lineHeight: '56px' } }}>
+            <IconContext.Provider value={{ style: { fontSize: "34px", lineHeight: '56px' } }}>
+                {currentTheme === 'dark' ?
                     <FaSun id='sun' onClick={(e) => { handleTheme(e) }}></FaSun>
-                </IconContext.Provider>
-
-                :
-
-                <IconContext.Provider value={{ style: { fontSize: "34px", lineHeight: '56px' } }}>
+                    :
                     <FaMoon id='moon' onClick={(e) => { handleTheme(e) }}></FaMoon>
-                </IconContext.Provider>
-            }
+                }
+            </IconContext.Provider>
         </header>
     );
 }
