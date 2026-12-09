@@ -14,7 +14,7 @@ const About = () => {
                         I find immense satisfaction in crafting user-centric experiences that have a positive impact.
                     </p>
                 </div>
-                <img src={IanImg} alt="Ian's passport" className="passport" /> 
+                <img src={IanImg} alt="Ian's passport" className="passport" width="200" height="200" /> 
                 
             </div>
         </section>

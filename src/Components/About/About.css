@@ -24,8 +24,9 @@
 }
 
 #about img {
-    max-width: 220px;
-    max-height: 220px;
+    width: min(65cqw, 500px);
+    height: auto;
+    aspect-ratio: 1;
     border-radius: 50%;
     object-fit: cover;
 }
@@ -46,6 +47,10 @@ em {
         .about__text {
             flex: 1;
         }
+
+        #about img.passport {
+        width: min(40cqw, 300px);
+    }
     }
 }
 
